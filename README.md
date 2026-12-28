@@ -1,128 +1,30 @@
-# Hi, I'm Manish Soni 👋
+# Hi, I'm Manish Soni
 
-### Full-Stack Software Engineer · Backend · AI Infrastructure · Distributed Systems
+**Founding Engineer @ MentorBox.ai** · Backend · Realtime Systems · AI Agents
+IIIT Nagpur CSE '26 · Previously SWE Intern @ Morphle Labs (YC W20)
 
-I build and ship production systems across **backend, frontend, cloud, and AI**.
+I build production systems where correctness and latency both matter.
 
-Currently working on production AI/EdTech systems, with hands-on experience in **FastAPI, PostgreSQL, Kafka, Redis, Docker, AWS, TypeScript, and Next.js**.
+## What I've shipped
 
-I'm especially interested in building systems that are:
+- **Go realtime quiz server** (MentorBox.ai) — WebSockets, one actor goroutine per room, DynamoDB journal, active/standby failover on ECS Fargate. Synthetic 10,000-student load on one 4 vCPU node: answer-receipt p99 54 ms, 285,085 answers, 0 duplicates. Chaos-tested failover (toxiproxy): takeover p95 4.1 s, every answer scored exactly once.
+- **LangGraph counselling copilot** (MentorBox.ai) — conditional routing, escalation policies, human-in-the-loop review over unstructured student data.
+- **DeepMentor** (MentorBox.ai) — agentic learning platform: FastAPI/Django, PostgreSQL, Redis, SSE/WebSocket streaming, RAG.
+- **Pathology scanner software** (Morphle Labs) — Python/Django + Java/Spring Boot services interfacing C++ scanner layers; OpenCV slide detection, synchronised strobe/camera triggering; realtime collaboration for pathology workflows.
 
-* reliable under real workloads
-* observable and debuggable
-* asynchronous and event-driven
-* useful to actual users
+## Proof of work
 
----
+- [logistics-ndr-voice-agent](https://github.com/soni0021/logistics-ndr-voice-agent) — Pipecat + Twilio voice agent with tool-backed actions and Prometheus/Grafana metrics
+- [hft-cpp-orderbook](https://github.com/soni0021/hft-cpp-orderbook) — C++20 price-time-priority matching engine with benchmark harness
+- [Two_way_integartion_system](https://github.com/soni0021/Two_way_integartion_system) — PostgreSQL ↔ Stripe bidirectional sync, Kafka, idempotent ingestion
+- [neet-paper-render-review](https://github.com/soni0021/neet-paper-render-review) — Claude Code skill auditing exam-paper rendering, 62 checks in CI
 
-## 🧑‍💻 What I Build
+## Stack
 
-### Backend & Distributed Systems
+Go · Python · TypeScript · Rust · C++ · FastAPI · Django · Next.js · PostgreSQL · DynamoDB · Redis · Kafka · LangGraph · AWS (ECS Fargate, CDK) · Docker · Prometheus/Grafana · load & chaos testing
 
-* FastAPI, Spring Boot, Django, Node.js
-* PostgreSQL, Redis, MongoDB
-* Kafka, WebSockets, SSE
-* REST APIs, background workers, event-driven services
-* Authentication, RBAC, service integrations
+## Contact
 
-### AI & Developer Infrastructure
+[LinkedIn](https://linkedin.com/in/manish-s-a44949250) · manishsoniiiitn.dev@gmail.com
 
-* LLM-powered production workflows
-* RAG pipelines
-* Multimodal AI systems
-* Agentic AI workflows
-* Evaluation and validation pipelines
-* Vector databases: Qdrant, Pinecone, pgvector
-* LangGraph
-
-### Cloud & DevOps
-
-* Docker
-* AWS: EC2, S3, IAM
-* Jenkins, GitHub Actions
-* Linux, NGINX
-* Prometheus, Grafana
-* CI/CD and production debugging
-
-### Frontend
-
-* TypeScript / JavaScript
-* Next.js
-* React
-* Building complete product surfaces from API to UI
-
----
-
-## 🚀 Currently
-
-**Software Engineer — [Mentorbox.ai](https://mentorbox.ai)**
-
-Building backend and AI infrastructure for a production **AI-powered learning and medical education platform**.
-
-Recent work includes:
-
-* Building document-intelligence pipelines that convert complex NEET/JEE PDFs into structured, machine-readable content
-* Designing **FastAPI + PostgreSQL + Redis** backend services
-* Building asynchronous workflows with **SSE-based job progress and human-in-the-loop validation**
-* Creating benchmark-driven evaluation pipelines for AI-generated educational content
-* Building **agentic AI workflows** that power personalized learning, content generation, and student-facing AI experiences
-* Working across **architecture, implementation, deployment, debugging, and production optimization**
-* Building systems designed to support **AI-powered learning experiences at scale**
-
----
-
-## 🏗️ Selected Projects
-
-### [Micro Marketplace](https://github.com/soni0021/ecommerce-microservices-master)
-
-**Java · Spring Boot · Spring Cloud · Kafka · Keycloak · Docker**
-
-Distributed e-commerce platform with independently deployable services for products, orders, inventory, and notifications.
-
-Highlights:
-
-* Spring Cloud microservices
-* Kafka-based asynchronous workflows
-* OAuth2 authentication with Keycloak
-* Resilience4j fault tolerance
-* Prometheus + Grafana + Zipkin observability
-* Dockerized end-to-end deployment
-
-### [Two-Way Integration System](https://github.com/soni0021/Two_way_integartion_system)
-
-**Python · FastAPI · PostgreSQL · Kafka · Stripe**
-
-Production-style synchronization system connecting PostgreSQL with Stripe through asynchronous event processing.
-
-Highlights:
-
-* Kafka background workers
-* Extensible provider architecture
-* ID mapping and synchronization state
-* Operational logging and debugging endpoints
-* Reliable asynchronous event propagation
-
-
----
-
-## 🔭 What I'm Looking For
-
-I'm interested in **early-stage engineering roles** where I can own a product surface end-to-end.
-
-That means going from:
-
-`idea → architecture → backend → frontend → infrastructure → deployment → production`
-
-I enjoy environments where the stack is not the constraint and the engineer is expected to solve the actual problem.
-
----
-
-## 📫 Connect
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/soni0021)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://www.linkedin.com/in/manish-s-a44949250/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)](https://leetcode.com/u/vhNyqefY3L/)
-
----
-
-> I like building systems that are useful, observable, and resilient and I'm happiest when I can own the entire path from idea to production.
+Open to founding/backend/AI-infrastructure roles — remote or Bengaluru/Noida.
