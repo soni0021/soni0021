@@ -18,7 +18,11 @@ Founding Engineer @ [MentorBox.ai](https://mentorbox.ai). I build realtime syste
 
 <!-- BUILDER-LOG:START -->
 **Recently updated**
-- _auto-updated daily by GitHub Actions_
+- [neet-paper-render-review](https://github.com/soni0021/neet-paper-render-review) — Claude Code skill auditing NEET exam-paper rendering — 62 deterministic checks in CI · 2026-10-07
+- [logistics-ndr-voice-agent](https://github.com/soni0021/logistics-ndr-voice-agent) — Pipecat + Twilio voice agent for logistics NDR calls — tool-backed actions, Prometheus/Grafana metrics · 2026-05-12
+- [ecommerce-microservices-master](https://github.com/soni0021/ecommerce-microservices-master) · 2026-04-12
+- [Video-Generator](https://github.com/soni0021/Video-Generator) · 2026-03-21
+- [Multi_Agent_Langgraph](https://github.com/soni0021/Multi_Agent_Langgraph) · 2026-02-08
 <!-- BUILDER-LOG:END -->
 
 [LinkedIn](https://linkedin.com/in/manish-s-a44949250) · manishsoniiiitn.dev@gmail.com · open to founding/backend/AI-infrastructure roles — remote or Bengaluru/Noida
